@@ -13,3 +13,7 @@ RMSSD of 56.0 ms.
 <img width="1050" height="660" alt="fig6_psd" src="https://github.com/user-attachments/assets/86034f23-e666-429c-8ef4-60815dc084f9" />
 <img width="1050" height="900" alt="fig5_tachogram" src="https://github.com/user-attachments/assets/3c9e7c7d-0828-417c-8fc6-9488f313b7ff" />
 <img width="1050" height="960" alt="fig4_rpeaks" src="https://github.com/user-attachments/assets/e16a2e67-bf96-40f6-9923-719e64b449c2" />
+
+Dataset: G. B. Moody and R. G. Mark, “MIT-BIH Arrhythmia Database (version
+1.0.0),” PhysioNet, 1992, doi: 10.13026/C2F305. [Online]. Available:
+https://physionet.org/content/mitdb/1.0.0/
